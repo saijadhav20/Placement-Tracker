@@ -1,0 +1,20 @@
+:root { --ink: #17253d; --paper: #f5f7fa; --card: #fff; --line: #c9d2e0; --accent: #2346a8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 760px; margin: auto; padding: 24px 16px; }
+input, select, button { font: inherit; padding: 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--card); color: inherit; min-width: 0; }
+button { background: var(--accent); color: #fff; cursor: pointer; }
+button:disabled { opacity: .6; }
+button.plain { background: none; color: var(--accent); }
+.form { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+label { display: grid; gap: 4px; }
+.filters { display: flex; gap: 8px; margin: 28px 0 12px; }
+.filters input { flex: 1; }
+.list { list-style: none; padding: 0; }
+.list li { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--card); padding: 12px; margin-bottom: 8px; border-left: 6px solid var(--accent); overflow-wrap: anywhere; }
+.list li > div { flex: 1 1 240px; }
+.list li[data-status="Offer"] { border-color: #17803d; }
+.list li[data-status="Rejected"] { border-color: #8a93a3; }
+.list li[data-status="Interview"] { border-color: #b26a00; }
+.list p { margin: 0; }
+.error { color: #a3121f; }
