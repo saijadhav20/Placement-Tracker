@@ -1,5 +1,4 @@
-README
- · MD
+
 # Placement Tracker
  
 A MERN app that keeps job and internship applications in one place.
@@ -63,21 +62,6 @@ In a second terminal, start the frontend:
     npm run dev
  
 Open http://localhost:5173.
- 
-## Screenshots
-Captured from the running app with sample data.
- 
-**All applications**
- 
-![All applications](docs/screenshots/dashboard.png)
- 
-**Filtered by status**
- 
-![Filtered by Interview](docs/screenshots/filter.png)
- 
-**Server unreachable**
- 
-![Error message](docs/screenshots/error.png)
  
 ## Testing
 With local MongoDB running:
